@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "874688940257",
+    "project_id": "balcony-d3beb",
+    "storage_bucket": "balcony-d3beb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:874688940257:android:d0c95f70f84a772eed0fa0",
+        "android_client_info": {
+          "package_name": "com.moltaqa.balcony"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrhjt-u5OjEMyL0wffgoAKy5GnuWSI6yU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
